@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "launchpilot-cra",
+    "slug": "launchpilot-cra",
+    "scheme": "launchpilot-cra",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

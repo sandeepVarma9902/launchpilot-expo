@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "target": "react-native",
+  "approval": "approved by selecting the React Native migration target",
+  "recommendations": [
+    {
+      "code": "custom-native-components",
+      "severity": "recommendation",
+      "risk": "high",
+      "file": "src/App.js",
+      "message": "Generate native component boundaries for: aside, i, small, article.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "manual-native-component",
+        "title": "Generated native component boundary",
+        "solution": "Preserve the component contract, generate a review item, and replace the unsupported renderer behind a native component boundary.",
+        "packages": []
+      }
+    },
+    {
+      "code": "browser-storage",
+      "severity": "recommendation",
+      "risk": "medium",
+      "file": "src/App.js",
+      "message": "Use an asynchronous native storage adapter.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "async-storage",
+        "title": "Persistent storage adapter",
+        "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+        "packages": [
+          "@react-native-async-storage/async-storage"
+        ]
+      }
+    },
+    {
+      "code": "browser-platform-api",
+      "severity": "recommendation",
+      "risk": "high",
+      "file": "src/App.js",
+      "message": "Move remaining browser access behind a typed platform adapter.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "platform-adapter",
+        "title": "Platform boundary adapter",
+        "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+        "packages": []
+      }
+    },
+    {
+      "code": "web-styling",
+      "severity": "recommendation",
+      "risk": "medium",
+      "file": "src/App.js",
+      "message": "Preserve class contracts with NativeWind and review imported stylesheet rules.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "nativewind-styling",
+        "title": "NativeWind styling bridge",
+        "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+        "packages": [
+          "nativewind"
+        ],
+        "devPackages": [
+          "tailwindcss"
+        ]
+      }
+    },
+    {
+      "code": "interactive-native-controls",
+      "severity": "recommendation",
+      "risk": "medium",
+      "file": "src/App.js",
+      "message": "Apply behavior-aware native controls.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "native-primitives",
+        "title": "Native primitives",
+        "solution": "Convert structural HTML to View/Text and interactive controls to Pressable, TextInput, Image, Link, or Picker.",
+        "packages": [
+          "@react-native-picker/picker"
+        ]
+      }
+    },
+    {
+      "code": "browser-storage",
+      "severity": "recommendation",
+      "risk": "medium",
+      "file": "src/App.test.js",
+      "message": "Use an asynchronous native storage adapter.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "async-storage",
+        "title": "Persistent storage adapter",
+        "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+        "packages": [
+          "@react-native-async-storage/async-storage"
+        ]
+      }
+    },
+    {
+      "code": "browser-platform-api",
+      "severity": "recommendation",
+      "risk": "high",
+      "file": "src/index.js",
+      "message": "Move remaining browser access behind a typed platform adapter.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "platform-adapter",
+        "title": "Platform boundary adapter",
+        "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+        "packages": []
+      }
+    },
+    {
+      "code": "web-styling",
+      "severity": "recommendation",
+      "risk": "medium",
+      "file": "src/index.js",
+      "message": "Preserve class contracts with NativeWind and review imported stylesheet rules.",
+      "approvalRequired": true,
+      "recipe": {
+        "id": "nativewind-styling",
+        "title": "NativeWind styling bridge",
+        "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+        "packages": [
+          "nativewind"
+        ],
+        "devPackages": [
+          "tailwindcss"
+        ]
+      }
+    }
+  ],
+  "requiredReview": [
+    "Run on iOS and Android",
+    "Confirm permissions and external credentials",
+    "Resolve generated TODO comments"
+  ]
+}

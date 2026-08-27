@@ -1,0 +1,17 @@
+{
+  "id": "2026-08-27T10-26-29-320Z",
+  "createdAt": "2026-08-27T10:26:29.328Z",
+  "files": [
+    ".gitignore",
+    "README.md",
+    "package-lock.json",
+    "package.json",
+    "public/index.html",
+    "src/App.js",
+    "src/App.test.js",
+    "src/data.js",
+    "src/index.js",
+    "src/setupTests.js",
+    "src/styles.css"
+  ]
+}

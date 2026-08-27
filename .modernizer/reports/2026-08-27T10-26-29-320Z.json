@@ -1,0 +1,1014 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-08-27T10:26:29.329Z",
+  "migration": "react-to-react-native",
+  "status": "verification-failed",
+  "checkpointId": "2026-08-27T10-26-29-320Z",
+  "forced": true,
+  "executionPolicy": {
+    "executor": "local",
+    "timeoutMs": 600000,
+    "maxRepairAttempts": 0
+  },
+  "scan": {
+    "schemaVersion": 1,
+    "scannedAt": "2026-08-27T10:26:29.313Z",
+    "root": "/Users/sandeepvarmalvs/Desktop/work/launchpilot-native-verified",
+    "project": {
+      "name": "launchpilot-cra",
+      "packageManager": "npm"
+    },
+    "framework": "create-react-app",
+    "confidence": "high",
+    "signals": [
+      "react-scripts dependency",
+      "react-scripts start script",
+      "public/index.html"
+    ],
+    "dependencies": {
+      "@testing-library/jest-dom": "^6.4.2",
+      "@testing-library/react": "^14.2.1",
+      "@testing-library/user-event": "^14.5.2",
+      "react": "^18.2.0",
+      "react-dom": "^18.2.0",
+      "react-scripts": "5.0.1",
+      "web-vitals": "^3.5.2"
+    },
+    "scripts": {
+      "start": "react-scripts start",
+      "build": "react-scripts build",
+      "test": "react-scripts test",
+      "eject": "react-scripts eject"
+    },
+    "entrypoints": [
+      "src/index.js"
+    ],
+    "envUsages": [],
+    "craCompatibility": {
+      "pathAliases": false,
+      "svgComponentImports": [],
+      "proxyRoutes": [],
+      "serviceWorker": {
+        "detected": false,
+        "strategy": null
+      }
+    },
+    "risk": {
+      "level": "low",
+      "blockers": 0,
+      "warnings": 0,
+      "findings": []
+    },
+    "nextjs": {
+      "schemaVersion": 1,
+      "readiness": {
+        "score": 62,
+        "level": "medium",
+        "blockers": 0,
+        "warnings": 4
+      },
+      "router": "unknown",
+      "routes": [],
+      "clientBoundaries": [
+        {
+          "file": "src/App.js",
+          "reasons": [
+            "browser APIs: localStorage, document",
+            "React hooks: useEffect, useState"
+          ]
+        },
+        {
+          "file": "src/App.test.js",
+          "reasons": [
+            "browser APIs: localStorage"
+          ]
+        },
+        {
+          "file": "src/index.js",
+          "reasons": [
+            "browser APIs: document"
+          ]
+        }
+      ],
+      "dataFetching": [],
+      "findings": [
+        {
+          "code": "browser-api",
+          "severity": "warning",
+          "file": "src/App.js",
+          "message": "Browser-only APIs require a client component or guarded access: localStorage, document."
+        },
+        {
+          "code": "browser-api",
+          "severity": "warning",
+          "file": "src/App.test.js",
+          "message": "Browser-only APIs require a client component or guarded access: localStorage."
+        },
+        {
+          "code": "browser-api",
+          "severity": "warning",
+          "file": "src/index.js",
+          "message": "Browser-only APIs require a client component or guarded access: document."
+        },
+        {
+          "code": "react-major-upgrade",
+          "severity": "warning",
+          "file": "package.json",
+          "message": "Next.js 16 requires upgrading the application to React 19.2 and Node.js 20.9 or newer."
+        }
+      ],
+      "gates": [
+        "route mapping approved",
+        "client/server boundaries reviewed",
+        "data-fetching strategy approved",
+        "behavioral tests available"
+      ]
+    },
+    "reactNative": {
+      "schemaVersion": 2,
+      "recommendedFramework": "expo-router",
+      "readiness": {
+        "score": 50,
+        "level": "approval-required",
+        "blockers": 0,
+        "warnings": 8
+      },
+      "components": [
+        {
+          "file": "src/App.js",
+          "elements": [
+            {
+              "from": "span",
+              "to": "Text"
+            },
+            {
+              "from": "div",
+              "to": "View"
+            },
+            {
+              "from": "aside",
+              "to": null
+            },
+            {
+              "from": "nav",
+              "to": "View"
+            },
+            {
+              "from": "a",
+              "to": "Link"
+            },
+            {
+              "from": "strong",
+              "to": "Text"
+            },
+            {
+              "from": "p",
+              "to": "Text"
+            },
+            {
+              "from": "button",
+              "to": "Pressable"
+            },
+            {
+              "from": "main",
+              "to": "View"
+            },
+            {
+              "from": "header",
+              "to": "View"
+            },
+            {
+              "from": "h1",
+              "to": "Text"
+            },
+            {
+              "from": "i",
+              "to": null
+            },
+            {
+              "from": "section",
+              "to": "View"
+            },
+            {
+              "from": "small",
+              "to": null
+            },
+            {
+              "from": "input",
+              "to": "TextInput"
+            },
+            {
+              "from": "article",
+              "to": null
+            },
+            {
+              "from": "h2",
+              "to": "Text"
+            },
+            {
+              "from": "form",
+              "to": "View"
+            },
+            {
+              "from": "footer",
+              "to": "View"
+            }
+          ],
+          "suggestedFile": "components/App.tsx"
+        }
+      ],
+      "elementInventory": {
+        "span": 16,
+        "div": 27,
+        "aside": 1,
+        "nav": 1,
+        "a": 4,
+        "strong": 11,
+        "p": 8,
+        "button": 6,
+        "main": 1,
+        "header": 1,
+        "h1": 1,
+        "i": 1,
+        "section": 3,
+        "small": 6,
+        "input": 2,
+        "article": 2,
+        "h2": 2,
+        "form": 1,
+        "footer": 1
+      },
+      "primitiveMappings": [
+        {
+          "from": "span",
+          "to": "Text",
+          "count": 16
+        },
+        {
+          "from": "div",
+          "to": "View",
+          "count": 27
+        },
+        {
+          "from": "aside",
+          "to": "GeneratedNativeComponent",
+          "count": 1
+        },
+        {
+          "from": "nav",
+          "to": "View",
+          "count": 1
+        },
+        {
+          "from": "a",
+          "to": "Link",
+          "count": 4
+        },
+        {
+          "from": "strong",
+          "to": "Text",
+          "count": 11
+        },
+        {
+          "from": "p",
+          "to": "Text",
+          "count": 8
+        },
+        {
+          "from": "button",
+          "to": "Pressable",
+          "count": 6
+        },
+        {
+          "from": "main",
+          "to": "View",
+          "count": 1
+        },
+        {
+          "from": "header",
+          "to": "View",
+          "count": 1
+        },
+        {
+          "from": "h1",
+          "to": "Text",
+          "count": 1
+        },
+        {
+          "from": "i",
+          "to": "GeneratedNativeComponent",
+          "count": 1
+        },
+        {
+          "from": "section",
+          "to": "View",
+          "count": 3
+        },
+        {
+          "from": "small",
+          "to": "GeneratedNativeComponent",
+          "count": 6
+        },
+        {
+          "from": "input",
+          "to": "TextInput",
+          "count": 2
+        },
+        {
+          "from": "article",
+          "to": "GeneratedNativeComponent",
+          "count": 2
+        },
+        {
+          "from": "h2",
+          "to": "Text",
+          "count": 2
+        },
+        {
+          "from": "form",
+          "to": "View",
+          "count": 1
+        },
+        {
+          "from": "footer",
+          "to": "View",
+          "count": 1
+        }
+      ],
+      "routeCandidates": [],
+      "findings": [
+        {
+          "code": "custom-native-components",
+          "severity": "recommendation",
+          "risk": "high",
+          "file": "src/App.js",
+          "message": "Generate native component boundaries for: aside, i, small, article.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "manual-native-component",
+            "title": "Generated native component boundary",
+            "solution": "Preserve the component contract, generate a review item, and replace the unsupported renderer behind a native component boundary.",
+            "packages": []
+          }
+        },
+        {
+          "code": "browser-storage",
+          "severity": "recommendation",
+          "risk": "medium",
+          "file": "src/App.js",
+          "message": "Use an asynchronous native storage adapter.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "async-storage",
+            "title": "Persistent storage adapter",
+            "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+            "packages": [
+              "@react-native-async-storage/async-storage"
+            ]
+          }
+        },
+        {
+          "code": "browser-platform-api",
+          "severity": "recommendation",
+          "risk": "high",
+          "file": "src/App.js",
+          "message": "Move remaining browser access behind a typed platform adapter.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "platform-adapter",
+            "title": "Platform boundary adapter",
+            "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+            "packages": []
+          }
+        },
+        {
+          "code": "web-styling",
+          "severity": "recommendation",
+          "risk": "medium",
+          "file": "src/App.js",
+          "message": "Preserve class contracts with NativeWind and review imported stylesheet rules.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "nativewind-styling",
+            "title": "NativeWind styling bridge",
+            "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+            "packages": [
+              "nativewind"
+            ],
+            "devPackages": [
+              "tailwindcss"
+            ]
+          }
+        },
+        {
+          "code": "interactive-native-controls",
+          "severity": "recommendation",
+          "risk": "medium",
+          "file": "src/App.js",
+          "message": "Apply behavior-aware native controls.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "native-primitives",
+            "title": "Native primitives",
+            "solution": "Convert structural HTML to View/Text and interactive controls to Pressable, TextInput, Image, Link, or Picker.",
+            "packages": [
+              "@react-native-picker/picker"
+            ]
+          }
+        },
+        {
+          "code": "browser-storage",
+          "severity": "recommendation",
+          "risk": "medium",
+          "file": "src/App.test.js",
+          "message": "Use an asynchronous native storage adapter.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "async-storage",
+            "title": "Persistent storage adapter",
+            "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+            "packages": [
+              "@react-native-async-storage/async-storage"
+            ]
+          }
+        },
+        {
+          "code": "browser-platform-api",
+          "severity": "recommendation",
+          "risk": "high",
+          "file": "src/index.js",
+          "message": "Move remaining browser access behind a typed platform adapter.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "platform-adapter",
+            "title": "Platform boundary adapter",
+            "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+            "packages": []
+          }
+        },
+        {
+          "code": "web-styling",
+          "severity": "recommendation",
+          "risk": "medium",
+          "file": "src/index.js",
+          "message": "Preserve class contracts with NativeWind and review imported stylesheet rules.",
+          "approvalRequired": true,
+          "recipe": {
+            "id": "nativewind-styling",
+            "title": "NativeWind styling bridge",
+            "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+            "packages": [
+              "nativewind"
+            ],
+            "devPackages": [
+              "tailwindcss"
+            ]
+          }
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "manual-native-component",
+          "title": "Generated native component boundary",
+          "solution": "Preserve the component contract, generate a review item, and replace the unsupported renderer behind a native component boundary.",
+          "packages": []
+        },
+        {
+          "id": "async-storage",
+          "title": "Persistent storage adapter",
+          "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+          "packages": [
+            "@react-native-async-storage/async-storage"
+          ]
+        },
+        {
+          "id": "platform-adapter",
+          "title": "Platform boundary adapter",
+          "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+          "packages": []
+        },
+        {
+          "id": "nativewind-styling",
+          "title": "NativeWind styling bridge",
+          "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+          "packages": [
+            "nativewind"
+          ],
+          "devPackages": [
+            "tailwindcss"
+          ]
+        },
+        {
+          "id": "native-primitives",
+          "title": "Native primitives",
+          "solution": "Convert structural HTML to View/Text and interactive controls to Pressable, TextInput, Image, Link, or Picker.",
+          "packages": [
+            "@react-native-picker/picker"
+          ]
+        },
+        {
+          "id": "async-storage",
+          "title": "Persistent storage adapter",
+          "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+          "packages": [
+            "@react-native-async-storage/async-storage"
+          ]
+        },
+        {
+          "id": "platform-adapter",
+          "title": "Platform boundary adapter",
+          "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+          "packages": []
+        },
+        {
+          "id": "nativewind-styling",
+          "title": "NativeWind styling bridge",
+          "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+          "packages": [
+            "nativewind"
+          ],
+          "devPackages": [
+            "tailwindcss"
+          ]
+        }
+      ],
+      "gates": [
+        "recommended native recipes approved",
+        "generated TODO decisions reviewed",
+        "iOS and Android behavioral tests available"
+      ],
+      "approvalRequired": true,
+      "automaticConversionEligible": true,
+      "convertible": true
+    },
+    "inventory": {
+      "files": 11,
+      "sourceFiles": 7
+    },
+    "capabilities": {
+      "craToVite": true,
+      "reactToNext": "compatibility-bridge",
+      "reactToReactNative": "analysis-ready"
+    }
+  },
+  "plan": {
+    "schemaVersion": 1,
+    "migration": "react-to-react-native",
+    "status": "analysis-ready",
+    "supported": true,
+    "strategy": "expo-router-incremental-conversion",
+    "reason": "Eligible for an Expo Router conversion using generated, reviewable native recipe decisions.",
+    "approvalRequired": true,
+    "recommendations": [
+      {
+        "id": "manual-native-component",
+        "title": "Generated native component boundary",
+        "solution": "Preserve the component contract, generate a review item, and replace the unsupported renderer behind a native component boundary.",
+        "packages": []
+      },
+      {
+        "id": "async-storage",
+        "title": "Persistent storage adapter",
+        "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+        "packages": [
+          "@react-native-async-storage/async-storage"
+        ]
+      },
+      {
+        "id": "platform-adapter",
+        "title": "Platform boundary adapter",
+        "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+        "packages": []
+      },
+      {
+        "id": "nativewind-styling",
+        "title": "NativeWind styling bridge",
+        "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+        "packages": [
+          "nativewind"
+        ],
+        "devPackages": [
+          "tailwindcss"
+        ]
+      },
+      {
+        "id": "native-primitives",
+        "title": "Native primitives",
+        "solution": "Convert structural HTML to View/Text and interactive controls to Pressable, TextInput, Image, Link, or Picker.",
+        "packages": [
+          "@react-native-picker/picker"
+        ]
+      },
+      {
+        "id": "async-storage",
+        "title": "Persistent storage adapter",
+        "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+        "packages": [
+          "@react-native-async-storage/async-storage"
+        ]
+      },
+      {
+        "id": "platform-adapter",
+        "title": "Platform boundary adapter",
+        "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+        "packages": []
+      },
+      {
+        "id": "nativewind-styling",
+        "title": "NativeWind styling bridge",
+        "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+        "packages": [
+          "nativewind"
+        ],
+        "devPackages": [
+          "tailwindcss"
+        ]
+      }
+    ],
+    "readiness": {
+      "score": 50,
+      "level": "approval-required",
+      "blockers": 0,
+      "warnings": 8
+    },
+    "framework": "expo-router",
+    "componentMappings": [
+      {
+        "file": "src/App.js",
+        "elements": [
+          {
+            "from": "span",
+            "to": "Text"
+          },
+          {
+            "from": "div",
+            "to": "View"
+          },
+          {
+            "from": "aside",
+            "to": null
+          },
+          {
+            "from": "nav",
+            "to": "View"
+          },
+          {
+            "from": "a",
+            "to": "Link"
+          },
+          {
+            "from": "strong",
+            "to": "Text"
+          },
+          {
+            "from": "p",
+            "to": "Text"
+          },
+          {
+            "from": "button",
+            "to": "Pressable"
+          },
+          {
+            "from": "main",
+            "to": "View"
+          },
+          {
+            "from": "header",
+            "to": "View"
+          },
+          {
+            "from": "h1",
+            "to": "Text"
+          },
+          {
+            "from": "i",
+            "to": null
+          },
+          {
+            "from": "section",
+            "to": "View"
+          },
+          {
+            "from": "small",
+            "to": null
+          },
+          {
+            "from": "input",
+            "to": "TextInput"
+          },
+          {
+            "from": "article",
+            "to": null
+          },
+          {
+            "from": "h2",
+            "to": "Text"
+          },
+          {
+            "from": "form",
+            "to": "View"
+          },
+          {
+            "from": "footer",
+            "to": "View"
+          }
+        ],
+        "suggestedFile": "components/App.tsx"
+      }
+    ],
+    "primitiveMappings": [
+      {
+        "from": "span",
+        "to": "Text",
+        "count": 16
+      },
+      {
+        "from": "div",
+        "to": "View",
+        "count": 27
+      },
+      {
+        "from": "aside",
+        "to": "GeneratedNativeComponent",
+        "count": 1
+      },
+      {
+        "from": "nav",
+        "to": "View",
+        "count": 1
+      },
+      {
+        "from": "a",
+        "to": "Link",
+        "count": 4
+      },
+      {
+        "from": "strong",
+        "to": "Text",
+        "count": 11
+      },
+      {
+        "from": "p",
+        "to": "Text",
+        "count": 8
+      },
+      {
+        "from": "button",
+        "to": "Pressable",
+        "count": 6
+      },
+      {
+        "from": "main",
+        "to": "View",
+        "count": 1
+      },
+      {
+        "from": "header",
+        "to": "View",
+        "count": 1
+      },
+      {
+        "from": "h1",
+        "to": "Text",
+        "count": 1
+      },
+      {
+        "from": "i",
+        "to": "GeneratedNativeComponent",
+        "count": 1
+      },
+      {
+        "from": "section",
+        "to": "View",
+        "count": 3
+      },
+      {
+        "from": "small",
+        "to": "GeneratedNativeComponent",
+        "count": 6
+      },
+      {
+        "from": "input",
+        "to": "TextInput",
+        "count": 2
+      },
+      {
+        "from": "article",
+        "to": "GeneratedNativeComponent",
+        "count": 2
+      },
+      {
+        "from": "h2",
+        "to": "Text",
+        "count": 2
+      },
+      {
+        "from": "form",
+        "to": "View",
+        "count": 1
+      },
+      {
+        "from": "footer",
+        "to": "View",
+        "count": 1
+      }
+    ],
+    "routeMappings": [],
+    "findings": [
+      {
+        "code": "custom-native-components",
+        "severity": "recommendation",
+        "risk": "high",
+        "file": "src/App.js",
+        "message": "Generate native component boundaries for: aside, i, small, article.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "manual-native-component",
+          "title": "Generated native component boundary",
+          "solution": "Preserve the component contract, generate a review item, and replace the unsupported renderer behind a native component boundary.",
+          "packages": []
+        }
+      },
+      {
+        "code": "browser-storage",
+        "severity": "recommendation",
+        "risk": "medium",
+        "file": "src/App.js",
+        "message": "Use an asynchronous native storage adapter.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "async-storage",
+          "title": "Persistent storage adapter",
+          "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+          "packages": [
+            "@react-native-async-storage/async-storage"
+          ]
+        }
+      },
+      {
+        "code": "browser-platform-api",
+        "severity": "recommendation",
+        "risk": "high",
+        "file": "src/App.js",
+        "message": "Move remaining browser access behind a typed platform adapter.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "platform-adapter",
+          "title": "Platform boundary adapter",
+          "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+          "packages": []
+        }
+      },
+      {
+        "code": "web-styling",
+        "severity": "recommendation",
+        "risk": "medium",
+        "file": "src/App.js",
+        "message": "Preserve class contracts with NativeWind and review imported stylesheet rules.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "nativewind-styling",
+          "title": "NativeWind styling bridge",
+          "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+          "packages": [
+            "nativewind"
+          ],
+          "devPackages": [
+            "tailwindcss"
+          ]
+        }
+      },
+      {
+        "code": "interactive-native-controls",
+        "severity": "recommendation",
+        "risk": "medium",
+        "file": "src/App.js",
+        "message": "Apply behavior-aware native controls.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "native-primitives",
+          "title": "Native primitives",
+          "solution": "Convert structural HTML to View/Text and interactive controls to Pressable, TextInput, Image, Link, or Picker.",
+          "packages": [
+            "@react-native-picker/picker"
+          ]
+        }
+      },
+      {
+        "code": "browser-storage",
+        "severity": "recommendation",
+        "risk": "medium",
+        "file": "src/App.test.js",
+        "message": "Use an asynchronous native storage adapter.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "async-storage",
+          "title": "Persistent storage adapter",
+          "solution": "Replace localStorage/sessionStorage with an asynchronous AsyncStorage adapter.",
+          "packages": [
+            "@react-native-async-storage/async-storage"
+          ]
+        }
+      },
+      {
+        "code": "browser-platform-api",
+        "severity": "recommendation",
+        "risk": "high",
+        "file": "src/index.js",
+        "message": "Move remaining browser access behind a typed platform adapter.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "platform-adapter",
+          "title": "Platform boundary adapter",
+          "solution": "Move window/document access behind a typed Platform adapter and implement native behavior per platform.",
+          "packages": []
+        }
+      },
+      {
+        "code": "web-styling",
+        "severity": "recommendation",
+        "risk": "medium",
+        "file": "src/index.js",
+        "message": "Preserve class contracts with NativeWind and review imported stylesheet rules.",
+        "approvalRequired": true,
+        "recipe": {
+          "id": "nativewind-styling",
+          "title": "NativeWind styling bridge",
+          "solution": "Preserve className contracts with NativeWind and flag stylesheet rules that need token-by-token review.",
+          "packages": [
+            "nativewind"
+          ],
+          "devPackages": [
+            "tailwindcss"
+          ]
+        }
+      }
+    ],
+    "gates": [
+      "recommended native recipes approved",
+      "generated TODO decisions reviewed",
+      "iOS and Android behavioral tests available"
+    ],
+    "phases": [
+      "create Expo Router workspace",
+      "convert shared logic and data modules",
+      "convert design tokens and styling",
+      "replace DOM primitives component-by-component",
+      "replace browser APIs with platform adapters",
+      "convert navigation",
+      "verify on iOS, Android, and web"
+    ]
+  },
+  "changes": [
+    "app.json",
+    "app/_layout.tsx",
+    "app/index.tsx",
+    "babel.config.js",
+    "expo-env.d.ts",
+    "global.css",
+    "migration-decisions.json",
+    "native-src/App.test.tsx",
+    "native-src/App.tsx",
+    "native-src/data.tsx",
+    "native-src/platform/index.ts",
+    "native-src/setupTests.tsx",
+    "package.json",
+    "tailwind.config.js",
+    "tsconfig.json"
+  ],
+  "repairs": [],
+  "verificationRuns": [
+    {
+      "attempt": 0,
+      "passed": false,
+      "checks": [
+        {
+          "name": "build",
+          "executor": "local",
+          "command": "npm run build",
+          "status": "failed",
+          "exitCode": 127,
+          "signal": null,
+          "durationMs": 229,
+          "output": "\n> launchpilot-cra@1.0.0 build\n> expo export --platform all --output-dir dist-expo\n\nsh: expo: command not found\n"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "passed": false,
+    "checks": [
+      {
+        "name": "build",
+        "executor": "local",
+        "command": "npm run build",
+        "status": "failed",
+        "exitCode": 127,
+        "signal": null,
+        "durationMs": 229,
+        "output": "\n> launchpilot-cra@1.0.0 build\n> expo export --platform all --output-dir dist-expo\n\nsh: expo: command not found\n"
+      }
+    ]
+  },
+  "finishedAt": "2026-08-27T10:26:29.567Z"
+}
